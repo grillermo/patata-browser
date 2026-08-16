@@ -1,0 +1,13 @@
+{
+  "": {
+    "dependencies": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/patatata_browserPackageTests.build/patatata_browserPackageTests.d",
+    "object": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/patatata_browserPackageTests.build/patatata_browserPackageTests.o",
+    "swift-dependencies": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/patatata_browserPackageTests.build/master.swiftdeps"
+  },
+  "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/patatata-browserPackageTests.derived/runner.swift": {
+    "object": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/patatata_browserPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/patatata_browserPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/patatata_browserPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/patatata_browserPackageTests.build/runner.dia"
+  }
+}

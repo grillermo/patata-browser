@@ -1,0 +1,31 @@
+{
+  "": {
+    "dependencies": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/PatatataBrowserTests.d",
+    "object": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/PatatataBrowserTests.o",
+    "swift-dependencies": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/master.swiftdeps"
+  },
+  "/Users/grillermo/c/patata-browser/Tests/PatatataBrowserTests/EventTapTests.swift": {
+    "object": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/EventTapTests.swift.o",
+    "swiftmodule": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/EventTapTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/EventTapTests.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/EventTapTests.dia"
+  },
+  "/Users/grillermo/c/patata-browser/Tests/PatatataBrowserTests/KeyPolicyTests.swift": {
+    "object": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/KeyPolicyTests.swift.o",
+    "swiftmodule": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/KeyPolicyTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/KeyPolicyTests.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/KeyPolicyTests.dia"
+  },
+  "/Users/grillermo/c/patata-browser/Tests/PatatataBrowserTests/KioskWindowTests.swift": {
+    "object": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/KioskWindowTests.swift.o",
+    "swiftmodule": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/KioskWindowTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/KioskWindowTests.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/KioskWindowTests.dia"
+  },
+  "/Users/grillermo/c/patata-browser/Tests/PatatataBrowserTests/URLPolicyTests.swift": {
+    "object": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/URLPolicyTests.swift.o",
+    "swiftmodule": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/URLPolicyTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/URLPolicyTests.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/patata-browser/.build/x86_64-apple-macosx/release/PatatataBrowserTests.build/URLPolicyTests.dia"
+  }
+}
