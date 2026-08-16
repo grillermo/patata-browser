@@ -77,8 +77,8 @@ final class EventTap {
 
         let input: KeyInput
         if type == .systemDefined {
-            let data1 = NSEvent(cgEvent: event)?.data1 ?? 0
-            input = .auxiliary(keyType: (data1 & 0xffff_0000) >> 16)
+            guard let auxiliaryInput = Self.auxiliaryInput(from: event) else { return nil }
+            input = auxiliaryInput
         } else {
             let keyCode = UInt16(event.getIntegerValueField(.keyboardEventKeycode))
             input = .keyboard(keyCode: keyCode, modifiers: Self.modifiers(from: event.flags))
@@ -93,6 +93,11 @@ final class EventTap {
             if type == .keyDown { onQuit() }
             return nil
         }
+    }
+
+    static func auxiliaryInput(from event: CGEvent) -> KeyInput? {
+        guard let data1 = NSEvent(cgEvent: event)?.data1 else { return nil }
+        return .auxiliary(keyType: (data1 & 0xffff_0000) >> 16)
     }
 
     private static func modifiers(from flags: CGEventFlags) -> KeyModifiers {
