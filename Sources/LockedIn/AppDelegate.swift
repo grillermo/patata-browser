@@ -1,5 +1,5 @@
 import AppKit
-@preconcurrency import ApplicationServices
+import ApplicationServices
 
 @MainActor
 final class AppDelegate: NSObject, NSApplicationDelegate {
@@ -10,7 +10,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         let accessibilityOptions = [
-            kAXTrustedCheckOptionPrompt.takeUnretainedValue() as String: true,
+            "AXTrustedCheckOptionPrompt": true,
         ] as CFDictionary
 
         guard AXIsProcessTrustedWithOptions(accessibilityOptions) else {
