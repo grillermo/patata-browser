@@ -15,9 +15,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
         guard AXIsProcessTrustedWithOptions(accessibilityOptions) else {
             showAccessibilityError(
-                "LockedIn requires Accessibility access to secure the kiosk. "
+                "Patatata Browser requires Accessibility access to secure the kiosk. "
                     + "Open System Settings → Privacy & Security → Accessibility, "
-                    + "enable LockedIn, then relaunch the app."
+                    + "enable Patatata Browser, then relaunch the app."
             )
             NSApp.terminate(nil)
             return
@@ -62,8 +62,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             kioskWindowController.close()
             noSleepAssertion.stop()
             showAccessibilityError(
-                "LockedIn could not start its kiosk keyboard protection. "
-                    + "Verify that LockedIn is enabled in System Settings → Privacy & Security "
+                "Patatata Browser could not start its kiosk keyboard protection. "
+                + "Verify that Patatata Browser is enabled in System Settings → Privacy & Security "
                     + "→ Accessibility, then relaunch the app."
             )
             NSApp.terminate(nil)

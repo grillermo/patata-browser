@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import LockedIn
+@testable import PatatataBrowser
 
 @Suite("URL policy")
 struct URLPolicyTests {

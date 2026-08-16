@@ -2,12 +2,12 @@
 import PackageDescription
 
 let package = Package(
-    name: "LockedIn",
+    name: "patatata-browser",
     platforms: [.macOS(.v14)],
-    products: [.executable(name: "LockedIn", targets: ["LockedIn"])],
+    products: [.executable(name: "PatatataBrowser", targets: ["PatatataBrowser"])],
     targets: [
         .executableTarget(
-            name: "LockedIn",
+            name: "PatatataBrowser",
             linkerSettings: [
                 .linkedFramework("AppKit"),
                 .linkedFramework("ApplicationServices"),
@@ -15,6 +15,6 @@ let package = Package(
                 .linkedFramework("WebKit"),
             ]
         ),
-        .testTarget(name: "LockedInTests", dependencies: ["LockedIn"]),
+        .testTarget(name: "PatatataBrowserTests", dependencies: ["PatatataBrowser"]),
     ]
 )

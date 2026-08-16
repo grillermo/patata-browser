@@ -1,6 +1,6 @@
 import AppKit
 import Testing
-@testable import LockedIn
+@testable import PatatataBrowser
 
 @MainActor
 @Suite("Event tap")

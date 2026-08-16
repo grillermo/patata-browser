@@ -1,5 +1,5 @@
 import Testing
-@testable import LockedIn
+@testable import PatatataBrowser
 
 @Suite("Key policy")
 struct KeyPolicyTests {

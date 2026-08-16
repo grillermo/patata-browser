@@ -1,6 +1,6 @@
-# LockedIn
+# patatata-browser
 
-LockedIn is a kiosk browser for tinyfingers.net.
+patatata-browser is a kiosk browser for tinyfingers.net.
 
 ## Requirements
 
@@ -19,19 +19,19 @@ scripts/build-app.sh
 Launch it:
 
 ```bash
-open dist/LockedIn.app
+open dist/PatatataBrowser.app
 ```
 
-On first launch, enable LockedIn in System Settings → Privacy & Security → Accessibility, then relaunch it.
+On first launch, enable Patatata Browser in System Settings → Privacy & Security → Accessibility, then relaunch it.
 
 ## Operator notes
 
 - Quit only with Ctrl-Option-Command-Q.
 - The power/Touch ID button cannot be intercepted; pressing it can still sleep or lock the Mac.
-- On a dedicated child-use Mac, you may optionally disable “Require password after screen saver begins or display is turned off.” This reduces security and LockedIn never changes this setting.
+- On a dedicated child-use Mac, you may optionally disable “Require password after screen saver begins or display is turned off.” This reduces security and Patatata Browser never changes this setting.
 - If the app misbehaves, reboot or terminate it remotely; the system-wide event tap dies with the process.
 - Ad-hoc signing causes Accessibility permission to be requested after rebuilds. To retain trust, create a stable local code-signing certificate and build with:
 
   ```bash
-  CODESIGN_IDENTITY="LockedIn Development" scripts/build-app.sh
+  CODESIGN_IDENTITY="Patatata Browser Development" scripts/build-app.sh
   ```

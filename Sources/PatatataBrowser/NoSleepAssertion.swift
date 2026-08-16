@@ -10,7 +10,7 @@ final class NoSleepAssertion {
         let result = IOPMAssertionCreateWithName(
             kIOPMAssertionTypePreventUserIdleDisplaySleep as CFString,
             IOPMAssertionLevel(kIOPMAssertionLevelOn),
-            "LockedIn kiosk session" as CFString,
+            "Patatata Browser kiosk session" as CFString,
             &newID
         )
 

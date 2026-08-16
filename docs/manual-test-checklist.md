@@ -24,6 +24,6 @@ Run every item on at least one macOS 14 Sonoma Mac and one macOS 15 Sequoia Mac,
 - [ ] Links and redirects to `http://tinyfingers.net`, subdomains, and unrelated hosts are canceled.
 - [ ] With networking disabled, the friendly error UI appears; after restoring networking, Retry returns to the page.
 - [ ] The display remains awake past the configured idle-display timeout.
-- [ ] While another app is frontmost through an external/remote action, LockedIn no longer swallows keyboard input.
+- [ ] While another app is frontmost through an external/remote action, Patatata Browser no longer swallows keyboard input.
 - [ ] After forced termination or reboot, normal keyboard shortcuts work.
 - [ ] A deliberate power/Touch ID press still sleeps or locks, matching the documented hardware limitation.
