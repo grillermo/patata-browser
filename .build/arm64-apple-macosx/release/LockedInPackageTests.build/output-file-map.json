@@ -1,0 +1,13 @@
+{
+  "": {
+    "dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/LockedInPackageTests.build/LockedInPackageTests.d",
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/LockedInPackageTests.build/LockedInPackageTests.o",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/LockedInPackageTests.build/master.swiftdeps"
+  },
+  "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/LockedInPackageTests.derived/runner.swift": {
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/LockedInPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/LockedInPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/LockedInPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/LockedInPackageTests.build/runner.dia"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "": {
+    "dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/PatatataBrowser.d",
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/PatatataBrowser.o",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/master.swiftdeps"
+  },
+  "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/AppDelegate.swift": {
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/AppDelegate.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/AppDelegate.dia"
+  },
+  "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/EventTap.swift": {
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/EventTap.swift.o",
+    "swiftmodule": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/EventTap~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/EventTap.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/EventTap.dia"
+  },
+  "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/KeyPolicy.swift": {
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/KeyPolicy.swift.o",
+    "swiftmodule": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/KeyPolicy~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/KeyPolicy.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/KeyPolicy.dia"
+  },
+  "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/KioskWindow.swift": {
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/KioskWindow.swift.o",
+    "swiftmodule": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/KioskWindow~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/KioskWindow.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/KioskWindow.dia"
+  },
+  "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/NoSleepAssertion.swift": {
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/NoSleepAssertion.swift.o",
+    "swiftmodule": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/NoSleepAssertion~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/NoSleepAssertion.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/NoSleepAssertion.dia"
+  },
+  "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/URLPolicy.swift": {
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/URLPolicy.swift.o",
+    "swiftmodule": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/URLPolicy~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/URLPolicy.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/URLPolicy.dia"
+  },
+  "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/WebController.swift": {
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/WebController.swift.o",
+    "swiftmodule": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/WebController~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/WebController.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/WebController.dia"
+  },
+  "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/main.swift": {
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/main.swift.o",
+    "swiftmodule": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/main.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/release/PatatataBrowser.build/main.dia"
+  }
+}

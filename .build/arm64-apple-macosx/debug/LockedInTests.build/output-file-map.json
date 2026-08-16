@@ -1,0 +1,33 @@
+{
+  "": {
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/master.swiftdeps"
+  },
+  "/Users/grillermo/c/locked-in-browser/Tests/LockedInTests/EventTapTests.swift": {
+    "dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/EventTapTests.d",
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/EventTapTests.swift.o",
+    "swiftmodule": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/EventTapTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/EventTapTests.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/EventTapTests.dia"
+  },
+  "/Users/grillermo/c/locked-in-browser/Tests/LockedInTests/KeyPolicyTests.swift": {
+    "dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/KeyPolicyTests.d",
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/KeyPolicyTests.swift.o",
+    "swiftmodule": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/KeyPolicyTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/KeyPolicyTests.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/KeyPolicyTests.dia"
+  },
+  "/Users/grillermo/c/locked-in-browser/Tests/LockedInTests/KioskWindowTests.swift": {
+    "dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/KioskWindowTests.d",
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/KioskWindowTests.swift.o",
+    "swiftmodule": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/KioskWindowTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/KioskWindowTests.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/KioskWindowTests.dia"
+  },
+  "/Users/grillermo/c/locked-in-browser/Tests/LockedInTests/URLPolicyTests.swift": {
+    "dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/URLPolicyTests.d",
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/URLPolicyTests.swift.o",
+    "swiftmodule": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/URLPolicyTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/URLPolicyTests.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInTests.build/URLPolicyTests.dia"
+  }
+}

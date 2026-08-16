@@ -1,0 +1,3 @@
+module LockedInPackageTests {
+    header "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/LockedInPackageTests.build/include/LockedInPackageTests-Swift.h"
+}

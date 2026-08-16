@@ -1,0 +1,884 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata-browserPackageTests.xctest/Contents/MacOS/patatata-browserPackageTests",
+      "packagePath" : "/Users/grillermo/c/locked-in-browser",
+      "productName" : "patatata-browserPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.PatatataBrowser-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/sources",
+      "importPath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/AppDelegate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/EventTap.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/KeyPolicy.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/KioskWindow.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/NoSleepAssertion.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/URLPolicy.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/WebController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "PatatataBrowser",
+      "moduleOutputPath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/Modules/PatatataBrowser.swiftmodule",
+      "objects" : [
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/AppDelegate.swift.o",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/EventTap.swift.o",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/KeyPolicy.swift.o",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/KioskWindow.swift.o",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/NoSleepAssertion.swift.o",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/URLPolicy.swift.o",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/WebController.swift.o",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/main.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "PatatataBrowser_main",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "locked_in_browser"
+      ],
+      "outputFileMapPath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/AppDelegate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/EventTap.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/KeyPolicy.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/KioskWindow.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/NoSleepAssertion.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/URLPolicy.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/WebController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/Modules/PatatataBrowser.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/AppDelegate.swift",
+        "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/EventTap.swift",
+        "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/KeyPolicy.swift",
+        "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/KioskWindow.swift",
+        "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/NoSleepAssertion.swift",
+        "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/URLPolicy.swift",
+        "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/WebController.swift",
+        "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/main.swift"
+      ],
+      "tempsPath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.PatatataBrowserTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/sources",
+      "importPath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/EventTapTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/KeyPolicyTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/KioskWindowTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/URLPolicyTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "PatatataBrowserTests",
+      "moduleOutputPath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/Modules/PatatataBrowserTests.swiftmodule",
+      "objects" : [
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/EventTapTests.swift.o",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/KeyPolicyTests.swift.o",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/KioskWindowTests.swift.o",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/URLPolicyTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "locked_in_browser"
+      ],
+      "outputFileMapPath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/EventTapTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/KeyPolicyTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/KioskWindowTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/URLPolicyTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/Modules/PatatataBrowserTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/EventTapTests.swift",
+        "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/KeyPolicyTests.swift",
+        "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/KioskWindowTests.swift",
+        "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/URLPolicyTests.swift"
+      ],
+      "tempsPath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.patatata-browserPackageTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/sources",
+      "importPath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata-browserPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/Modules/PatatataBrowserTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "patatata_browserPackageTests",
+      "moduleOutputPath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/Modules/patatata_browserPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/include/patatata-browserPackageTests-Swift.h",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "locked_in_browser"
+      ],
+      "outputFileMapPath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/Modules/patatata_browserPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata-browserPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "PatatataBrowser" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "PatatataBrowser",
+      "-package-name",
+      "locked_in_browser",
+      "-c",
+      "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/AppDelegate.swift",
+      "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/EventTap.swift",
+      "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/KeyPolicy.swift",
+      "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/KioskWindow.swift",
+      "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/NoSleepAssertion.swift",
+      "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/URLPolicy.swift",
+      "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/WebController.swift",
+      "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/main.swift",
+      "-I",
+      "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "PatatataBrowser_main",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "locked_in_browser",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "PatatataBrowserTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "PatatataBrowserTests",
+      "-package-name",
+      "locked_in_browser",
+      "-c",
+      "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/EventTapTests.swift",
+      "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/KeyPolicyTests.swift",
+      "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/KioskWindowTests.swift",
+      "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/URLPolicyTests.swift",
+      "-I",
+      "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "locked_in_browser",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "patatata_browserPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "patatata_browserPackageTests",
+      "-package-name",
+      "locked_in_browser",
+      "-c",
+      "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata-browserPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/include/patatata-browserPackageTests-Swift.h",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "locked_in_browser",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "PatatataBrowser" : [
+
+    ],
+    "PatatataBrowserTests" : [
+      "PatatataBrowser"
+    ],
+    "patatata_browserPackageTests" : [
+      "PatatataBrowserTests",
+      "PatatataBrowser"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata-browserPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata-browserPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser-entitlement.plist"
+    },
+    "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/AppDelegate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/EventTap.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/KeyPolicy.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/KioskWindow.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/NoSleepAssertion.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/URLPolicy.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/WebController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Sources/PatatataBrowser/main.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/sources"
+    },
+    "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/AppDelegate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/EventTap.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/KeyPolicy.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/KioskWindow.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/NoSleepAssertion.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/URLPolicy.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/WebController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/main.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.product/Objects.LinkFileList"
+    },
+    "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/EventTapTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/KeyPolicyTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/KioskWindowTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/Tests/PatatataBrowserTests/URLPolicyTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/sources"
+    },
+    "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata-browserPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/AppDelegate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/EventTap.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/KeyPolicy.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/KioskWindow.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/NoSleepAssertion.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/URLPolicy.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/WebController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowser.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/EventTapTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/KeyPolicyTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/KioskWindowTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/PatatataBrowserTests.build/URLPolicyTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/runner.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata-browserPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata-browserPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/sources"
+    },
+    "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

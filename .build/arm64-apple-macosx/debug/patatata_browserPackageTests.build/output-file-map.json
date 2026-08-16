@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/master.swiftdeps"
+  },
+  "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata-browserPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/runner.d",
+    "object": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/grillermo/c/locked-in-browser/.build/arm64-apple-macosx/debug/patatata_browserPackageTests.build/runner.dia"
+  }
+}
